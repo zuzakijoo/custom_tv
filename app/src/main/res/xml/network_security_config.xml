@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cadangan HTTP khusus server cuaca, untuk TV lama (Android 7.0 ke bawah)
+     yang sertifikat HTTPS-nya sudah kedaluwarsa. Domain lain tetap wajib HTTPS. -->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">api.open-meteo.com</domain>
+        <domain includeSubdomains="false">geocoding-api.open-meteo.com</domain>
+    </domain-config>
+</network-security-config>
